@@ -1,0 +1,5 @@
+{
+  "name": "SGX HighVis",
+  "description": "Spatial computing 3D model inspection interface with hand-tracking gesture controls.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
